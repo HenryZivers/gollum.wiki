@@ -1,1 +1,0 @@
-This is the wiki site of [zivers.com](http://www.zivers.com)
