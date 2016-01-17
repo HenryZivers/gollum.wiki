@@ -68,6 +68,20 @@ git add .
 git push origin master
 ```
 
+不妨写一个脚本运行gollum
+
+```
+#!/bin/bash
+gollum /srv/www/gollum
+```
+
+执行脚本
+```
+chmod +x gollum.sh
+nohup ./gollum.sh&
+```
+
+
 ### Nginx
 
 绑定域名需要使用Nginx做反向代理，配置参考
