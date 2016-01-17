@@ -165,3 +165,8 @@ server {
 
 }
 ```
+
+
+Ref
+
+https://codex.wordpress.org/Nginx
