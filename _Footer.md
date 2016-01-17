@@ -1,1 +1,1 @@
-Back to [Home](wiki.zivers.com)
+Back to [Home](/Home)
