@@ -1155,3 +1155,497 @@ localhost - - [17/Jan/2016:14:39:57 CST] "GET /favicon.ico HTTP/1.0" 302 0
 http://wiki.zivers.com/Home -> /favicon.ico
 localhost - - [17/Jan/2016:14:39:57 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
 http://wiki.zivers.com/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:14:46:25 CST] "GET / HTTP/1.0" 302 0
+- -> /
+localhost - - [17/Jan/2016:14:46:25 CST] "GET /Home HTTP/1.0" 200 3466
+- -> /Home
+localhost - - [17/Jan/2016:14:56:32 CST] "GET / HTTP/1.0" 302 0
+- -> /
+localhost - - [17/Jan/2016:14:56:32 CST] "GET /Home HTTP/1.0" 200 3651
+- -> /Home
+localhost - - [17/Jan/2016:14:56:34 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /favicon.ico
+localhost - - [17/Jan/2016:14:56:34 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:14:59:11 CST] "GET /Home HTTP/1.0" 200 3858
+- -> /Home
+localhost - - [17/Jan/2016:14:59:11 CST] "GET /css/gollum.css HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /css/gollum.css
+localhost - - [17/Jan/2016:14:59:11 CST] "GET /css/editor.css HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /css/editor.css
+localhost - - [17/Jan/2016:14:59:11 CST] "GET /css/template.css HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /css/template.css
+localhost - - [17/Jan/2016:14:59:11 CST] "GET /css/dialog.css HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /css/dialog.css
+localhost - - [17/Jan/2016:14:59:11 CST] "GET /javascript/jquery-1.7.2.min.js HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /javascript/jquery-1.7.2.min.js
+localhost - - [17/Jan/2016:14:59:11 CST] "GET /javascript/mousetrap.min.js HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /javascript/mousetrap.min.js
+localhost - - [17/Jan/2016:14:59:11 CST] "GET /javascript/gollum.js HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /javascript/gollum.js
+localhost - - [17/Jan/2016:14:59:11 CST] "GET /javascript/gollum.dialog.js HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /javascript/gollum.dialog.js
+localhost - - [17/Jan/2016:14:59:12 CST] "GET /javascript/gollum.placeholder.js HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /javascript/gollum.placeholder.js
+localhost - - [17/Jan/2016:14:59:12 CST] "GET /javascript/editor/gollum.editor.js HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /javascript/editor/gollum.editor.js
+localhost - - [17/Jan/2016:14:59:12 CST] "GET /css/print.css HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /css/print.css
+localhost - - [17/Jan/2016:14:59:12 CST] "GET /images/icon-sprite.png HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /images/icon-sprite.png
+localhost - - [17/Jan/2016:14:59:13 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /favicon.ico
+localhost - - [17/Jan/2016:14:59:13 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:14:59:15 CST] "GET /pages HTTP/1.0" 200 2493
+http://wiki.zivers.com/Home -> /pages
+localhost - - [17/Jan/2016:14:59:15 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/pages -> /favicon.ico
+localhost - - [17/Jan/2016:14:59:15 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/pages -> /create/favicon.ico
+localhost - - [17/Jan/2016:14:59:17 CST] "GET /pages/website/ HTTP/1.0" 200 2481
+http://wiki.zivers.com/pages -> /pages/website/
+localhost - - [17/Jan/2016:14:59:17 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/pages/website/ -> /favicon.ico
+localhost - - [17/Jan/2016:14:59:17 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/pages/website/ -> /create/favicon.ico
+localhost - - [17/Jan/2016:14:59:17 CST] "GET /pages/website/ruby/ HTTP/1.0" 200 2518
+http://wiki.zivers.com/pages/website/ -> /pages/website/ruby/
+localhost - - [17/Jan/2016:14:59:18 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/pages/website/ruby/ -> /favicon.ico
+localhost - - [17/Jan/2016:14:59:18 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/pages/website/ruby/ -> /create/favicon.ico
+localhost - - [17/Jan/2016:14:59:18 CST] "GET /website/ruby/gollum HTTP/1.0" 200 7023
+http://wiki.zivers.com/pages/website/ruby/ -> /website/ruby/gollum
+localhost - - [17/Jan/2016:14:59:20 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/website/ruby/gollum -> /favicon.ico
+localhost - - [17/Jan/2016:14:59:20 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/website/ruby/gollum -> /create/favicon.ico
+localhost - - [17/Jan/2016:14:59:22 CST] "GET /website/ruby/wiki.zivers.com HTTP/1.0" 302 0
+http://wiki.zivers.com/website/ruby/gollum -> /website/ruby/wiki.zivers.com
+localhost - - [17/Jan/2016:14:59:22 CST] "GET /create/website/ruby/wiki.zivers.com HTTP/1.0" 200 6681
+http://wiki.zivers.com/website/ruby/gollum -> /create/website/ruby/wiki.zivers.com
+localhost - - [17/Jan/2016:14:59:22 CST] "GET /javascript/editor/langs/markdown.js?_=1453013936775 HTTP/1.0" 200 11837
+http://wiki.zivers.com/create/website/ruby/wiki.zivers.com -> /javascript/editor/langs/markdown.js?_=1453013936775
+localhost - - [17/Jan/2016:14:59:23 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/create/website/ruby/wiki.zivers.com -> /favicon.ico
+localhost - - [17/Jan/2016:14:59:23 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/create/website/ruby/wiki.zivers.com -> /create/favicon.ico
+localhost - - [17/Jan/2016:14:59:29 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/website/ruby/gollum -> /favicon.ico
+localhost - - [17/Jan/2016:14:59:29 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/website/ruby/gollum -> /create/favicon.ico
+localhost - - [17/Jan/2016:14:59:35 CST] "GET /Home HTTP/1.0" 200 3858
+http://wiki.zivers.com/website/ruby/gollum -> /Home
+localhost - - [17/Jan/2016:14:59:35 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /favicon.ico
+localhost - - [17/Jan/2016:14:59:35 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:14:59:38 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/website/ruby/gollum -> /favicon.ico
+localhost - - [17/Jan/2016:14:59:38 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/website/ruby/gollum -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:00:48 CST] "GET /website/ruby/gollum HTTP/1.0" 200 7013
+http://wiki.zivers.com/pages/website/ruby/ -> /website/ruby/gollum
+localhost - - [17/Jan/2016:15:00:49 CST] "GET /css/gollum.css HTTP/1.0" 304 0
+http://wiki.zivers.com/website/ruby/gollum -> /css/gollum.css
+localhost - - [17/Jan/2016:15:00:49 CST] "GET /css/dialog.css HTTP/1.0" 304 0
+http://wiki.zivers.com/website/ruby/gollum -> /css/dialog.css
+localhost - - [17/Jan/2016:15:00:49 CST] "GET /css/editor.css HTTP/1.0" 304 0
+http://wiki.zivers.com/website/ruby/gollum -> /css/editor.css
+localhost - - [17/Jan/2016:15:00:49 CST] "GET /javascript/jquery-1.7.2.min.js HTTP/1.0" 304 0
+http://wiki.zivers.com/website/ruby/gollum -> /javascript/jquery-1.7.2.min.js
+localhost - - [17/Jan/2016:15:00:49 CST] "GET /css/template.css HTTP/1.0" 304 0
+http://wiki.zivers.com/website/ruby/gollum -> /css/template.css
+localhost - - [17/Jan/2016:15:00:49 CST] "GET /javascript/mousetrap.min.js HTTP/1.0" 304 0
+http://wiki.zivers.com/website/ruby/gollum -> /javascript/mousetrap.min.js
+localhost - - [17/Jan/2016:15:00:49 CST] "GET /javascript/gollum.js HTTP/1.0" 304 0
+http://wiki.zivers.com/website/ruby/gollum -> /javascript/gollum.js
+localhost - - [17/Jan/2016:15:00:49 CST] "GET /javascript/gollum.dialog.js HTTP/1.0" 304 0
+http://wiki.zivers.com/website/ruby/gollum -> /javascript/gollum.dialog.js
+localhost - - [17/Jan/2016:15:00:49 CST] "GET /javascript/gollum.placeholder.js HTTP/1.0" 304 0
+http://wiki.zivers.com/website/ruby/gollum -> /javascript/gollum.placeholder.js
+localhost - - [17/Jan/2016:15:00:49 CST] "GET /javascript/editor/gollum.editor.js HTTP/1.0" 304 0
+http://wiki.zivers.com/website/ruby/gollum -> /javascript/editor/gollum.editor.js
+localhost - - [17/Jan/2016:15:00:49 CST] "GET /css/print.css HTTP/1.0" 304 0
+http://wiki.zivers.com/website/ruby/gollum -> /css/print.css
+localhost - - [17/Jan/2016:15:00:49 CST] "GET /images/icon-sprite.png HTTP/1.0" 304 0
+http://wiki.zivers.com/website/ruby/gollum -> /images/icon-sprite.png
+localhost - - [17/Jan/2016:15:00:50 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/website/ruby/gollum -> /favicon.ico
+localhost - - [17/Jan/2016:15:00:50 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/website/ruby/gollum -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:00:50 CST] "GET /fonts/fontawesome-webfont.woff?v=4.0.3 HTTP/1.0" 304 0
+http://wiki.zivers.com/website/ruby/gollum -> /fonts/fontawesome-webfont.woff?v=4.0.3
+localhost - - [17/Jan/2016:15:00:51 CST] "GET /Home HTTP/1.0" 200 3848
+http://wiki.zivers.com/website/ruby/gollum -> /Home
+localhost - - [17/Jan/2016:15:00:53 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /favicon.ico
+localhost - - [17/Jan/2016:15:00:53 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:00:54 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/website/ruby/gollum -> /favicon.ico
+localhost - - [17/Jan/2016:15:00:54 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/website/ruby/gollum -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:00:56 CST] "GET /Home HTTP/1.0" 200 3848
+http://wiki.zivers.com/website/ruby/gollum -> /Home
+localhost - - [17/Jan/2016:15:00:57 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /favicon.ico
+localhost - - [17/Jan/2016:15:00:57 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:00:59 CST] "GET /Home HTTP/1.0" 200 3848
+http://wiki.zivers.com/Home -> /Home
+localhost - - [17/Jan/2016:15:01:00 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /favicon.ico
+localhost - - [17/Jan/2016:15:01:00 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:06:51 CST] "GET /Home HTTP/1.0" 200 3848
+http://wiki.zivers.com/Home -> /Home
+localhost - - [17/Jan/2016:15:06:51 CST] "GET /css/gollum.css HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /css/gollum.css
+localhost - - [17/Jan/2016:15:06:51 CST] "GET /css/editor.css HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /css/editor.css
+localhost - - [17/Jan/2016:15:06:51 CST] "GET /css/dialog.css HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /css/dialog.css
+localhost - - [17/Jan/2016:15:06:51 CST] "GET /css/template.css HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /css/template.css
+localhost - - [17/Jan/2016:15:06:51 CST] "GET /javascript/mousetrap.min.js HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /javascript/mousetrap.min.js
+localhost - - [17/Jan/2016:15:06:51 CST] "GET /javascript/jquery-1.7.2.min.js HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /javascript/jquery-1.7.2.min.js
+localhost - - [17/Jan/2016:15:06:51 CST] "GET /javascript/gollum.js HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /javascript/gollum.js
+localhost - - [17/Jan/2016:15:06:51 CST] "GET /javascript/gollum.dialog.js HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /javascript/gollum.dialog.js
+localhost - - [17/Jan/2016:15:06:51 CST] "GET /javascript/gollum.placeholder.js HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /javascript/gollum.placeholder.js
+localhost - - [17/Jan/2016:15:06:51 CST] "GET /javascript/editor/gollum.editor.js HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /javascript/editor/gollum.editor.js
+localhost - - [17/Jan/2016:15:06:51 CST] "GET /css/print.css HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /css/print.css
+localhost - - [17/Jan/2016:15:06:51 CST] "GET /images/icon-sprite.png HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /images/icon-sprite.png
+localhost - - [17/Jan/2016:15:06:52 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /favicon.ico
+localhost - - [17/Jan/2016:15:06:52 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:06:54 CST] "GET / HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /
+localhost - - [17/Jan/2016:15:06:54 CST] "GET /Home HTTP/1.0" 200 3848
+http://wiki.zivers.com/Home -> /Home
+localhost - - [17/Jan/2016:15:06:56 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /favicon.ico
+localhost - - [17/Jan/2016:15:06:56 CST] "GET / HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /
+localhost - - [17/Jan/2016:15:06:56 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:06:56 CST] "GET /Home HTTP/1.0" 200 3848
+http://wiki.zivers.com/Home -> /Home
+localhost - - [17/Jan/2016:15:06:57 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /favicon.ico
+localhost - - [17/Jan/2016:15:06:57 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:07:42 CST] "GET /Home HTTP/1.0" 200 3848
+http://wiki.zivers.com/Home -> /Home
+localhost - - [17/Jan/2016:15:07:43 CST] "GET /css/dialog.css HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /css/dialog.css
+localhost - - [17/Jan/2016:15:07:43 CST] "GET /css/gollum.css HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /css/gollum.css
+localhost - - [17/Jan/2016:15:07:43 CST] "GET /css/editor.css HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /css/editor.css
+localhost - - [17/Jan/2016:15:07:43 CST] "GET /css/template.css HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /css/template.css
+localhost - - [17/Jan/2016:15:07:43 CST] "GET /javascript/mousetrap.min.js HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /javascript/mousetrap.min.js
+localhost - - [17/Jan/2016:15:07:43 CST] "GET /javascript/jquery-1.7.2.min.js HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /javascript/jquery-1.7.2.min.js
+localhost - - [17/Jan/2016:15:07:43 CST] "GET /javascript/editor/gollum.editor.js HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /javascript/editor/gollum.editor.js
+localhost - - [17/Jan/2016:15:07:43 CST] "GET /javascript/gollum.js HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /javascript/gollum.js
+localhost - - [17/Jan/2016:15:07:43 CST] "GET /javascript/gollum.dialog.js HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /javascript/gollum.dialog.js
+localhost - - [17/Jan/2016:15:07:43 CST] "GET /javascript/gollum.placeholder.js HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /javascript/gollum.placeholder.js
+localhost - - [17/Jan/2016:15:07:43 CST] "GET /css/print.css HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /css/print.css
+localhost - - [17/Jan/2016:15:07:43 CST] "GET /images/icon-sprite.png HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /images/icon-sprite.png
+localhost - - [17/Jan/2016:15:07:44 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /favicon.ico
+localhost - - [17/Jan/2016:15:07:44 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:07:45 CST] "GET / HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /
+localhost - - [17/Jan/2016:15:07:45 CST] "GET /Home HTTP/1.0" 200 3848
+http://wiki.zivers.com/Home -> /Home
+localhost - - [17/Jan/2016:15:07:47 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /favicon.ico
+localhost - - [17/Jan/2016:15:07:47 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:07:47 CST] "GET / HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /
+localhost - - [17/Jan/2016:15:07:47 CST] "GET /Home HTTP/1.0" 200 3848
+http://wiki.zivers.com/Home -> /Home
+localhost - - [17/Jan/2016:15:07:48 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /favicon.ico
+localhost - - [17/Jan/2016:15:07:48 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:07:49 CST] "GET / HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /
+localhost - - [17/Jan/2016:15:07:49 CST] "GET /Home HTTP/1.0" 200 3848
+http://wiki.zivers.com/Home -> /Home
+localhost - - [17/Jan/2016:15:07:50 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /favicon.ico
+localhost - - [17/Jan/2016:15:07:50 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:07:50 CST] "GET / HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /
+localhost - - [17/Jan/2016:15:07:50 CST] "GET /Home HTTP/1.0" 200 3848
+http://wiki.zivers.com/Home -> /Home
+localhost - - [17/Jan/2016:15:07:51 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /favicon.ico
+localhost - - [17/Jan/2016:15:07:51 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:07:54 CST] "GET /Wiki HTTP/1.0" 302 0
+- -> /Wiki
+localhost - - [17/Jan/2016:15:07:54 CST] "GET /create/Wiki HTTP/1.0" 200 6600
+- -> /create/Wiki
+localhost - - [17/Jan/2016:15:07:55 CST] "GET /javascript/editor/langs/markdown.js?_=1453014449204 HTTP/1.0" 200 11837
+http://wiki.zivers.com/create/Wiki -> /javascript/editor/langs/markdown.js?_=1453014449204
+localhost - - [17/Jan/2016:15:07:55 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/create/Wiki -> /favicon.ico
+localhost - - [17/Jan/2016:15:07:55 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/create/Wiki -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:07:57 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /favicon.ico
+localhost - - [17/Jan/2016:15:07:57 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:08:39 CST] "GET /Home HTTP/1.0" 200 3848
+http://wiki.zivers.com/Home -> /Home
+localhost - - [17/Jan/2016:15:08:39 CST] "GET /css/gollum.css HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /css/gollum.css
+localhost - - [17/Jan/2016:15:08:39 CST] "GET /css/editor.css HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /css/editor.css
+localhost - - [17/Jan/2016:15:08:39 CST] "GET /css/dialog.css HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /css/dialog.css
+localhost - - [17/Jan/2016:15:08:39 CST] "GET /css/template.css HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /css/template.css
+localhost - - [17/Jan/2016:15:08:39 CST] "GET /javascript/gollum.dialog.js HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /javascript/gollum.dialog.js
+localhost - - [17/Jan/2016:15:08:39 CST] "GET /javascript/mousetrap.min.js HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /javascript/mousetrap.min.js
+localhost - - [17/Jan/2016:15:08:39 CST] "GET /javascript/gollum.js HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /javascript/gollum.js
+localhost - - [17/Jan/2016:15:08:39 CST] "GET /javascript/jquery-1.7.2.min.js HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /javascript/jquery-1.7.2.min.js
+localhost - - [17/Jan/2016:15:08:39 CST] "GET /javascript/gollum.placeholder.js HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /javascript/gollum.placeholder.js
+localhost - - [17/Jan/2016:15:08:39 CST] "GET /javascript/editor/gollum.editor.js HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /javascript/editor/gollum.editor.js
+localhost - - [17/Jan/2016:15:08:39 CST] "GET /css/print.css HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /css/print.css
+localhost - - [17/Jan/2016:15:08:39 CST] "GET /images/icon-sprite.png HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /images/icon-sprite.png
+localhost - - [17/Jan/2016:15:08:40 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /favicon.ico
+localhost - - [17/Jan/2016:15:08:40 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:08:41 CST] "GET /Home HTTP/1.0" 200 3848
+http://wiki.zivers.com/Home -> /Home
+localhost - - [17/Jan/2016:15:08:41 CST] "GET /css/gollum.css HTTP/1.0" 200 14856
+http://wiki.zivers.com/Home -> /css/gollum.css
+localhost - - [17/Jan/2016:15:08:41 CST] "GET /css/dialog.css HTTP/1.0" 200 5267
+http://wiki.zivers.com/Home -> /css/dialog.css
+localhost - - [17/Jan/2016:15:08:41 CST] "GET /css/editor.css HTTP/1.0" 200 17485
+http://wiki.zivers.com/Home -> /css/editor.css
+localhost - - [17/Jan/2016:15:08:41 CST] "GET /css/template.css HTTP/1.0" 200 12977
+http://wiki.zivers.com/Home -> /css/template.css
+localhost - - [17/Jan/2016:15:08:41 CST] "GET /javascript/mousetrap.min.js HTTP/1.0" 200 3196
+http://wiki.zivers.com/Home -> /javascript/mousetrap.min.js
+localhost - - [17/Jan/2016:15:08:41 CST] "GET /javascript/jquery-1.7.2.min.js HTTP/1.0" 200 94840
+http://wiki.zivers.com/Home -> /javascript/jquery-1.7.2.min.js
+localhost - - [17/Jan/2016:15:08:41 CST] "GET /javascript/gollum.js HTTP/1.0" 200 10502
+http://wiki.zivers.com/Home -> /javascript/gollum.js
+localhost - - [17/Jan/2016:15:08:41 CST] "GET /javascript/gollum.dialog.js HTTP/1.0" 200 9599
+http://wiki.zivers.com/Home -> /javascript/gollum.dialog.js
+localhost - - [17/Jan/2016:15:08:41 CST] "GET /javascript/gollum.placeholder.js HTTP/1.0" 200 1203
+http://wiki.zivers.com/Home -> /javascript/gollum.placeholder.js
+localhost - - [17/Jan/2016:15:08:42 CST] "GET /javascript/editor/gollum.editor.js HTTP/1.0" 200 36822
+http://wiki.zivers.com/Home -> /javascript/editor/gollum.editor.js
+localhost - - [17/Jan/2016:15:08:42 CST] "GET /css/print.css HTTP/1.0" 200 183
+http://wiki.zivers.com/Home -> /css/print.css
+localhost - - [17/Jan/2016:15:08:42 CST] "GET /images/icon-sprite.png HTTP/1.0" 200 9542
+http://wiki.zivers.com/css/gollum.css -> /images/icon-sprite.png
+localhost - - [17/Jan/2016:15:08:43 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /favicon.ico
+localhost - - [17/Jan/2016:15:08:43 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:08:47 CST] "GET /Home.md HTTP/1.0" 200 518
+- -> /Home.md
+localhost - - [17/Jan/2016:15:08:47 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /favicon.ico
+localhost - - [17/Jan/2016:15:08:47 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:08:50 CST] "GET /Home HTTP/1.0" 200 3848
+http://wiki.zivers.com/Home -> /Home
+localhost - - [17/Jan/2016:15:08:51 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /favicon.ico
+localhost - - [17/Jan/2016:15:08:51 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:08:51 CST] "GET /Home HTTP/1.0" 200 3848
+http://wiki.zivers.com/Home -> /Home
+localhost - - [17/Jan/2016:15:08:52 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /favicon.ico
+localhost - - [17/Jan/2016:15:08:52 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:09:06 CST] "GET /Home HTTP/1.0" 200 3848
+http://wiki.zivers.com/Home -> /Home
+localhost - - [17/Jan/2016:15:09:06 CST] "GET /css/editor.css HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /css/editor.css
+localhost - - [17/Jan/2016:15:09:06 CST] "GET /css/gollum.css HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /css/gollum.css
+localhost - - [17/Jan/2016:15:09:06 CST] "GET /css/dialog.css HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /css/dialog.css
+localhost - - [17/Jan/2016:15:09:06 CST] "GET /css/template.css HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /css/template.css
+localhost - - [17/Jan/2016:15:09:06 CST] "GET /javascript/jquery-1.7.2.min.js HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /javascript/jquery-1.7.2.min.js
+localhost - - [17/Jan/2016:15:09:06 CST] "GET /javascript/mousetrap.min.js HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /javascript/mousetrap.min.js
+localhost - - [17/Jan/2016:15:09:06 CST] "GET /javascript/gollum.placeholder.js HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /javascript/gollum.placeholder.js
+localhost - - [17/Jan/2016:15:09:06 CST] "GET /javascript/gollum.dialog.js HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /javascript/gollum.dialog.js
+localhost - - [17/Jan/2016:15:09:06 CST] "GET /javascript/gollum.js HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /javascript/gollum.js
+localhost - - [17/Jan/2016:15:09:06 CST] "GET /javascript/editor/gollum.editor.js HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /javascript/editor/gollum.editor.js
+localhost - - [17/Jan/2016:15:09:06 CST] "GET /css/print.css HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /css/print.css
+localhost - - [17/Jan/2016:15:09:07 CST] "GET /images/icon-sprite.png HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /images/icon-sprite.png
+localhost - - [17/Jan/2016:15:09:07 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /favicon.ico
+localhost - - [17/Jan/2016:15:09:07 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:09:09 CST] "GET /edit/Home HTTP/1.0" 200 6526
+http://wiki.zivers.com/Home -> /edit/Home
+localhost - - [17/Jan/2016:15:09:10 CST] "GET /javascript/editor/langs/markdown.js?_=1453014524110 HTTP/1.0" 200 11837
+http://wiki.zivers.com/edit/Home -> /javascript/editor/langs/markdown.js?_=1453014524110
+localhost - - [17/Jan/2016:15:09:10 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/edit/Home -> /favicon.ico
+localhost - - [17/Jan/2016:15:09:10 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/edit/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:09:28 CST] "POST /edit/Home HTTP/1.0" 303 0
+http://wiki.zivers.com/edit/Home -> /edit/Home
+localhost - - [17/Jan/2016:15:09:28 CST] "GET /Home HTTP/1.0" 200 3824
+http://wiki.zivers.com/edit/Home -> /Home
+localhost - - [17/Jan/2016:15:09:30 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /favicon.ico
+localhost - - [17/Jan/2016:15:09:30 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:09:45 CST] "GET /edit/Home HTTP/1.0" 200 6502
+http://wiki.zivers.com/Home -> /edit/Home
+localhost - - [17/Jan/2016:15:09:45 CST] "GET /javascript/editor/langs/markdown.js?_=1453014559469 HTTP/1.0" 200 11837
+http://wiki.zivers.com/edit/Home -> /javascript/editor/langs/markdown.js?_=1453014559469
+localhost - - [17/Jan/2016:15:09:46 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/edit/Home -> /favicon.ico
+localhost - - [17/Jan/2016:15:09:46 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/edit/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:10:01 CST] "POST /edit/Home HTTP/1.0" 303 0
+http://wiki.zivers.com/edit/Home -> /edit/Home
+localhost - - [17/Jan/2016:15:10:01 CST] "GET /Home HTTP/1.0" 200 3824
+http://wiki.zivers.com/edit/Home -> /Home
+localhost - - [17/Jan/2016:15:10:03 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /favicon.ico
+localhost - - [17/Jan/2016:15:10:03 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:10:04 CST] "GET /edit/Home HTTP/1.0" 200 6502
+http://wiki.zivers.com/Home -> /edit/Home
+localhost - - [17/Jan/2016:15:10:05 CST] "GET /javascript/editor/langs/markdown.js?_=1453014579016 HTTP/1.0" 200 11837
+http://wiki.zivers.com/edit/Home -> /javascript/editor/langs/markdown.js?_=1453014579016
+localhost - - [17/Jan/2016:15:10:06 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/edit/Home -> /favicon.ico
+localhost - - [17/Jan/2016:15:10:06 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/edit/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:10:10 CST] "POST /edit/Home HTTP/1.0" 303 0
+http://wiki.zivers.com/edit/Home -> /edit/Home
+localhost - - [17/Jan/2016:15:10:11 CST] "GET /Home HTTP/1.0" 200 3478
+http://wiki.zivers.com/edit/Home -> /Home
+localhost - - [17/Jan/2016:15:10:11 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /favicon.ico
+localhost - - [17/Jan/2016:15:10:11 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:10:23 CST] "GET /pages HTTP/1.0" 200 2493
+http://wiki.zivers.com/Home -> /pages
+localhost - - [17/Jan/2016:15:10:24 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/pages -> /favicon.ico
+localhost - - [17/Jan/2016:15:10:24 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/pages -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:10:25 CST] "GET /pages/website/ HTTP/1.0" 200 2481
+http://wiki.zivers.com/pages -> /pages/website/
+localhost - - [17/Jan/2016:15:10:26 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/pages/website/ -> /favicon.ico
+localhost - - [17/Jan/2016:15:10:26 CST] "GET /pages/website/ruby/ HTTP/1.0" 200 2518
+http://wiki.zivers.com/pages/website/ -> /pages/website/ruby/
+localhost - - [17/Jan/2016:15:10:26 CST] "GET /create/favicon.ico HTTP/1.0" 200 0
+http://wiki.zivers.com/pages/website/ -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:10:27 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/pages/website/ruby/ -> /favicon.ico
+localhost - - [17/Jan/2016:15:10:27 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/pages/website/ruby/ -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:10:27 CST] "GET /website/ruby/gollum HTTP/1.0" 200 6667
+http://wiki.zivers.com/pages/website/ruby/ -> /website/ruby/gollum
+localhost - - [17/Jan/2016:15:10:28 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/website/ruby/gollum -> /favicon.ico
+localhost - - [17/Jan/2016:15:10:28 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/website/ruby/gollum -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:10:28 CST] "GET /fonts/fontawesome-webfont.woff?v=4.0.3 HTTP/1.0" 304 0
+http://wiki.zivers.com/Home -> /fonts/fontawesome-webfont.woff?v=4.0.3
+localhost - - [17/Jan/2016:15:10:31 CST] "GET /edit/website/ruby/gollum HTTP/1.0" 200 8548
+http://wiki.zivers.com/website/ruby/gollum -> /edit/website/ruby/gollum
+localhost - - [17/Jan/2016:15:10:31 CST] "GET /javascript/editor/langs/markdown.js?_=1453014605622 HTTP/1.0" 200 11837
+http://wiki.zivers.com/edit/website/ruby/gollum -> /javascript/editor/langs/markdown.js?_=1453014605622
+localhost - - [17/Jan/2016:15:10:32 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/edit/website/ruby/gollum -> /favicon.ico
+localhost - - [17/Jan/2016:15:10:32 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/edit/website/ruby/gollum -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:11:03 CST] "POST /edit/gollum HTTP/1.0" 303 0
+http://wiki.zivers.com/edit/website/ruby/gollum -> /edit/gollum
+localhost - - [17/Jan/2016:15:11:03 CST] "GET /website/ruby/gollum HTTP/1.0" 200 6845
+http://wiki.zivers.com/edit/website/ruby/gollum -> /website/ruby/gollum
+localhost - - [17/Jan/2016:15:11:05 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/website/ruby/gollum -> /favicon.ico
+localhost - - [17/Jan/2016:15:11:05 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/website/ruby/gollum -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:11:06 CST] "GET /Home HTTP/1.0" 200 3656
+http://wiki.zivers.com/website/ruby/gollum -> /Home
+localhost - - [17/Jan/2016:15:11:07 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /favicon.ico
+localhost - - [17/Jan/2016:15:11:07 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:11:10 CST] "GET /edit/Home HTTP/1.0" 200 6489
+http://wiki.zivers.com/Home -> /edit/Home
+localhost - - [17/Jan/2016:15:11:10 CST] "GET /javascript/editor/langs/markdown.js?_=1453014644580 HTTP/1.0" 200 11837
+http://wiki.zivers.com/edit/Home -> /javascript/editor/langs/markdown.js?_=1453014644580
+localhost - - [17/Jan/2016:15:11:11 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/edit/Home -> /favicon.ico
+localhost - - [17/Jan/2016:15:11:11 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/edit/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:11:16 CST] "POST /edit/Home HTTP/1.0" 303 0
+http://wiki.zivers.com/edit/Home -> /edit/Home
+localhost - - [17/Jan/2016:15:11:16 CST] "GET /Home HTTP/1.0" 200 3478
+http://wiki.zivers.com/edit/Home -> /Home
+localhost - - [17/Jan/2016:15:11:16 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/Home -> /favicon.ico
+localhost - - [17/Jan/2016:15:11:16 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/Home -> /create/favicon.ico
+localhost - - [17/Jan/2016:15:11:21 CST] "GET /edit/Home HTTP/1.0" 200 6468
+http://wiki.zivers.com/Home -> /edit/Home
+localhost - - [17/Jan/2016:15:11:21 CST] "GET /javascript/editor/langs/markdown.js?_=1453014655696 HTTP/1.0" 200 11837
+http://wiki.zivers.com/edit/Home -> /javascript/editor/langs/markdown.js?_=1453014655696
+localhost - - [17/Jan/2016:15:11:22 CST] "GET /favicon.ico HTTP/1.0" 302 0
+http://wiki.zivers.com/edit/Home -> /favicon.ico
+localhost - - [17/Jan/2016:15:11:22 CST] "GET /create/favicon.ico HTTP/1.0" 200 6633
+http://wiki.zivers.com/edit/Home -> /create/favicon.ico
