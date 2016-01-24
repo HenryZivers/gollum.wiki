@@ -9,6 +9,5 @@ Directory List
 │   ├───── Python
 │
 │
-├─ server
+├─ linux
 ```
-Server
