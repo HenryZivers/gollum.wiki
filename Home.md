@@ -6,7 +6,7 @@ Directory List
 │
 ├─ Project
 │    └──── web
-│           └── mysql
+│           └── gollum
 ├─ Server
 │    ├──── database
 │    │      └── mysql
